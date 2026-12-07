@@ -28,7 +28,7 @@ threat-intelligence feed.
 - **Project name:** Network Intrusion Detection Lab
 - **Associated with:** Self-directed (career transition into cybersecurity)
 - **Date:** December 2026
-- **Project URL:** https://github.com/Akhil-Bade/network-intrusion-detection-lab
+- **Project URL:** https://github.com/Akhil-DSec/network-intrusion-detection-lab
 - **Description:** Python and SQLite NIDS lab that analyses synthetic
   flow records with five detection rules — port scan, SYN flood, DNS
   tunnelling, exfiltration and known-bad IP/port — and produces
@@ -85,7 +85,7 @@ Suggested topics: `python`, `sqlite`, `intrusion-detection`,
 > feed. That honesty is part of the point: a portfolio project
 > should be small, tested and honestly limited.
 >
-> Repository: https://github.com/Akhil-Bade/network-intrusion-detection-lab
+> Repository: https://github.com/Akhil-DSec/network-intrusion-detection-lab
 >
 > This is the fifth and last project in my five-project cybersecurity
 > portfolio: AI threat detection, cloud misconfiguration scanning,
@@ -98,7 +98,7 @@ Shorter version:
 > flow records with five detection rules — port scan, SYN flood, DNS
 > tunnelling, exfiltration, known-bad IP/port. 242 flows, 7 alerts
 > (4 Critical, 3 High), 0 alerts on normal traffic, 84 tests
-> passing. Repo: https://github.com/Akhil-Bade/network-intrusion-detection-lab
+> passing. Repo: https://github.com/Akhil-DSec/network-intrusion-detection-lab
 
 ## Pre-posting checklist
 
